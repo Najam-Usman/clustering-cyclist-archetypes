@@ -1,0 +1,210 @@
+{
+  "clustering_method": "DBSCAN",
+  "parameters": {
+    "eps": 0.48999999999999977,
+    "min_samples": 17
+  },
+  "results": {
+    "total_athletes": 964,
+    "n_clusters": 10,
+    "clustered_athletes": 260,
+    "noise_points": 704,
+    "noise_percentage": 73.02904564315352,
+    "silhouette_score": 0.6213873028755188
+  },
+  "cluster_sizes": {
+    "-1": 704,
+    "0": 57,
+    "1": 48,
+    "4": 22,
+    "9": 22,
+    "7": 21,
+    "2": 19,
+    "5": 19,
+    "3": 18,
+    "8": 17,
+    "6": 17
+  },
+  "cluster_profiles": {
+    "0": {
+      "size": 57,
+      "percentage": "21.9%",
+      "top_strengths": {
+        "power_fatigue_index_std": 1.2288359395853004,
+        "power_pacing_index_mean": 0.915760847026326,
+        "tiss_delta_mean": 0.5340779858697473,
+        "power_zone_mean": 0.4449809524491904,
+        "skiba_wprime_tau_mean": 0.42703079727904125
+      },
+      "top_weaknesses": {
+        "power_fatigue_index_mean": -1.0895762169512917,
+        "max_heartrate_mean": -0.8568624012386434,
+        "meanpowervariance_mean": -0.8263659200155906,
+        "1m_critical_power_hr_mean": -0.7656810763939221,
+        "wb_mean": -0.7285014376295574
+      }
+    },
+    "1": {
+      "size": 48,
+      "percentage": "18.5%",
+      "top_strengths": {
+        "power_pacing_index_mean": 1.0139180181275345,
+        "power_zone_mean": 0.8294046622230447,
+        "peak_percent_mean": 0.8044809163619797,
+        "90m_peak_hr_mean": 0.64806325290575,
+        "tiss_delta_mean": 0.6403779905893376
+      },
+      "top_weaknesses": {
+        "meanpowervariance_mean": -1.0125997969580547,
+        "power_fatigue_index_mean": -0.67961788874726,
+        "cp_setting_mean": -0.6574826306532233,
+        "hrnp_mean": -0.6526950481319266,
+        "wb_mean": -0.6292911051280801
+      }
+    },
+    "2": {
+      "size": 19,
+      "percentage": "7.3%",
+      "top_strengths": {
+        "wb_mean": 2.2259168782717795,
+        "time_riding_mean": 1.6551370155189835,
+        "cp_setting_mean": 1.5862502227961286,
+        "trimp_zonal_points_mean": 1.5849165244129113,
+        "max_cadence_mean": 1.5093761937038865
+      },
+      "top_weaknesses": {
+        "power_zone_mean": -1.1626314334249308,
+        "skiba_wprime_tau_mean": -1.0730401721213116,
+        "peak_percent_mean": -1.0412356987405866,
+        "power_pacing_index_mean": -0.8759663124271703,
+        "power_fatigue_index_std": -0.8454675456585242
+      }
+    },
+    "3": {
+      "size": 18,
+      "percentage": "6.9%",
+      "top_strengths": {
+        "antiss_score_mean": 2.49666999856353,
+        "skiba_wprime_matches_mean": 2.2432787569000396,
+        "atiss_score_mean": 1.8818307229159517,
+        "meanpowervariance_mean": 1.4501556929216741,
+        "triscore_mean": 1.3827936808991008
+      },
+      "top_weaknesses": {
+        "tiss_delta_mean": -1.8284604761088747,
+        "power_pacing_index_mean": -0.909686948690916,
+        "power_fatigue_index_std": -0.8511537140175593,
+        "skiba_wprime_tau_mean": -0.7580019664504056,
+        "skiba_wprime_low_mean": -0.4032870424604546
+      }
+    },
+    "4": {
+      "size": 22,
+      "percentage": "8.5%",
+      "top_strengths": {
+        "60m_critical_power_hr_mean": 1.2159906201537192,
+        "1m_critical_power_hr_mean": 1.1840048534240164,
+        "max_heartrate_mean": 1.1785736646675347,
+        "1m_peak_hr_mean": 1.1140669911699592,
+        "60m_peak_hr_mean": 0.8813945824831956
+      },
+      "top_weaknesses": {
+        "tiss_delta_mean": -0.8331368932610745,
+        "power_pacing_index_mean": -0.5762696019329003,
+        "skiba_wprime_tau_mean": -0.5051910743665522,
+        "power_fatigue_index_std": -0.45915611026331704,
+        "athlete_weight_mean": -0.35517882891100766
+      }
+    },
+    "5": {
+      "size": 19,
+      "percentage": "7.3%",
+      "top_strengths": {
+        "60m_critical_power_hr_mean": 1.3563058966592492,
+        "max_heartrate_mean": 1.1366309470314662,
+        "hr_zone_mean": 1.1249728939528147,
+        "1m_peak_hr_mean": 1.1193545460384797,
+        "60m_peak_hr_mean": 0.9763926697449349
+      },
+      "top_weaknesses": {
+        "hrnp_min": -1.1299044521168518,
+        "hrnp_mean": -1.0991376943811786,
+        "athlete_weight_mean": -1.0121435628757791,
+        "a_skiba_response_index_mean": -0.9366110382038427,
+        "cp_setting_mean": -0.840359394632251
+      }
+    },
+    "6": {
+      "size": 17,
+      "percentage": "6.5%",
+      "top_strengths": {
+        "skiba_wprime_maxmatch_mean": 3.0343077085209154,
+        "skiba_wprime_tau_mean": 2.406946976847532,
+        "triscore_min": 1.157483060173678,
+        "triscore_mean": 0.9793654430945213,
+        "hrnp_std": 0.6535557263351431
+      },
+      "top_weaknesses": {
+        "skiba_wprime_low_mean": -1.3274979016337878,
+        "activity_crc_mean": -0.8313161351884645,
+        "power_fatigue_index_std": -0.5086985606512597,
+        "power_pacing_index_mean": -0.4918573149828278,
+        "hr_zone_mean": -0.46455211634357196
+      }
+    },
+    "7": {
+      "size": 21,
+      "percentage": "8.1%",
+      "top_strengths": {
+        "cp_setting_mean": 1.409777333824143,
+        "hrnp_mean": 1.3335089018879986,
+        "hrnp_std": 1.0716079353440835,
+        "meanpowervariance_mean": 1.0361849706895325,
+        "a_skiba_response_index_mean": 0.9359514093438773
+      },
+      "top_weaknesses": {
+        "skiba_wprime_tau_mean": -1.0054650968525873,
+        "hr_zone_mean": -0.8528140882564812,
+        "peak_percent_mean": -0.8123975684469775,
+        "power_pacing_index_mean": -0.8011023100492549,
+        "power_fatigue_index_std": -0.7731266738471472
+      }
+    },
+    "8": {
+      "size": 17,
+      "percentage": "6.5%",
+      "top_strengths": {
+        "time_riding_mean": 1.5799200903360708,
+        "time_riding_std": 1.124995156429734,
+        "triscore_mean": 1.124385957591937,
+        "trimp_zonal_points_mean": 1.0219073815938335,
+        "hrnp_min": 1.0031722742019629
+      },
+      "top_weaknesses": {
+        "60m_critical_power_hr_mean": -1.7052119249656765,
+        "max_heartrate_mean": -1.4017303432983326,
+        "1m_critical_power_hr_mean": -1.2708502615264083,
+        "1m_peak_hr_mean": -1.2181512042115574,
+        "hr_zone_mean": -1.1405751154132484
+      }
+    },
+    "9": {
+      "size": 22,
+      "percentage": "8.5%",
+      "top_strengths": {
+        "meanpowervariance_mean": 0.6805494511789009,
+        "power_fatigue_index_mean": 0.5617667960658972,
+        "athlete_weight_mean": 0.5407435123264546,
+        "hrnp_min": 0.46902617247926215,
+        "skiba_wprime_low_mean": 0.16920606221822376
+      },
+      "top_weaknesses": {
+        "60m_peak_hr_mean": -1.7376660285264882,
+        "90m_peak_hr_mean": -1.692515544815615,
+        "1m_peak_hr_mean": -1.2507757987408439,
+        "trimp_100_points_mean": -1.2342825465250444,
+        "trimp_points_mean": -1.1950911983640318
+      }
+    }
+  }
+}

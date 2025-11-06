@@ -1,0 +1,17 @@
+cluster,feature,z_score
+6,skiba_wprime_maxmatch_mean,3.0343077085209154
+3,antiss_score_mean,2.49666999856353
+6,skiba_wprime_tau_mean,2.406946976847532
+3,skiba_wprime_matches_mean,2.2432787569000396
+2,wb_mean,2.2259168782717795
+3,atiss_score_mean,1.8818307229159517
+3,tiss_delta_mean,-1.8284604761088747
+9,60m_peak_hr_mean,-1.7376660285264882
+8,60m_critical_power_hr_mean,-1.7052119249656765
+9,90m_peak_hr_mean,-1.692515544815615
+2,time_riding_mean,1.6551370155189835
+2,cp_setting_mean,1.5862502227961286
+2,trimp_zonal_points_mean,1.5849165244129113
+8,time_riding_mean,1.5799200903360708
+2,max_cadence_mean,1.5093761937038865
+2,trimp_100_points_mean,1.5073687314298028
